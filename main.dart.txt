@@ -1,0 +1,27 @@
+void main () {
+
+  dynamic name = "Alice";
+    name = 25;
+   print ("Welcome,$name!");   
+ }
+
+
+void main () {
+  
+double result = calculatePerimeter (10, 5, false);
+print ('The result for a triangle is ' + result.toString());
+
+result = calculatePerimeter(7,5,true);
+print('The result for a triangle is ' + result.toString());
+}
+ 
+double calculatePerimeter(double width, double height,bool isTriangle) {
+double area;
+if (isTriangle) {
+area = width * height / 2;
+}
+else {
+area = width * height;
+}
+return area;
+}
